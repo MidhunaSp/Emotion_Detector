@@ -134,5 +134,4 @@ instead of just remembering the last one that felt better.
 
 ## 👩‍💻 Author
 
-**Midhuna Varshini S.P.**  
-Final Year Student | Machine Learning Enthusiast  
+**Midhuna Varshini S P**  
