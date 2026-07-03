@@ -129,3 +129,10 @@ between iterations are:
 Log each run's config + resulting per-class F1 somewhere (a CSV or
 even just commit messages) so you can actually compare iterations
 instead of just remembering the last one that felt better.
+
+---
+
+## 👩‍💻 Author
+
+**Midhuna Varshini S.P.**  
+Final Year Student | Machine Learning Enthusiast  
